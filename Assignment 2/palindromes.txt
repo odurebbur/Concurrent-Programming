@@ -1,0 +1,190 @@
+Palindrome: rever
+Palindrome: did
+Palindrome: rotor
+Palindrome: s
+Palindrome: DOD
+Palindrome: dud
+Palindrome: e
+Palindrome: eke
+Palindrome: sis
+Palindrome: ere
+Palindrome: eve
+Palindrome: ewe
+Palindrome: eye
+Palindrome: f
+Palindrome: s's
+Palindrome: g
+Palindrome: gag
+Palindrome: bub
+Palindrome: c
+Palindrome: CDC
+Palindrome: civic
+Palindrome: d
+Palindrome: dad
+Palindrome: deed
+Palindrome: t
+Palindrome: tat
+Palindrome: teet
+Palindrome: tenet
+Palindrome: tit
+Palindrome: TNT
+Palindrome: toot
+Palindrome: tot
+Palindrome: u
+Palindrome: v
+Palindrome: w
+Palindrome: wow
+Palindrome: x
+Palindrome: y
+Palindrome: z
+Palindrome: a
+Palindrome: AAA
+Palindrome: k
+Palindrome: ABA
+Palindrome: gig
+Palindrome: non
+Palindrome: noon
+Palindrome: gog
+Palindrome: nun
+Palindrome: l
+Palindrome: o
+Palindrome: ala
+Palindrome: h
+Palindrome: level
+Palindrome: AMA
+Palindrome: p
+Palindrome: ana
+Palindrome: pap
+Palindrome: m
+Palindrome: PDP
+Palindrome: madam
+Palindrome: peep
+Palindrome: pep
+Palindrome: huh
+Palindrome: pip
+Palindrome: i
+Palindrome: b
+Palindrome: ii
+Palindrome: iii
+Palindrome: poop
+Palindrome: pop
+Palindrome: minim
+Palindrome: bib
+Palindrome: mum
+Palindrome: bob
+Palindrome: j
+Palindrome: pup
+Palindrome: q
+Palindrome: n
+Palindrome: r
+Palindrome: radar
+Palindrome: refer
+Semordnilap: nip <--> pin
+Semordnilap: nit <--> tin
+Semordnilap: no <--> on
+Semordnilap: gar <--> rag
+Semordnilap: not <--> ton
+Semordnilap: gas <--> sag
+Semordnilap: now <--> won
+Semordnilap: nut <--> tun
+Semordnilap: oat <--> tao
+Semordnilap: gel <--> leg
+Semordnilap: keel <--> leek
+Semordnilap: keep <--> peek
+Semordnilap: bud <--> dub
+Semordnilap: rot <--> tor
+Semordnilap: abut <--> tuba
+Semordnilap: tort <--> trot
+Semordnilap: AC <--> CA
+Semordnilap: TV <--> VT
+Semordnilap: burg <--> grub
+Semordnilap: knot <--> tonk
+Semordnilap: way <--> yaw
+Semordnilap: bus <--> sub
+Semordnilap: dew <--> wed
+Semordnilap: saw <--> was
+Semordnilap: but <--> tub
+Semordnilap: dial <--> laid
+Semordnilap: lager <--> regal
+Semordnilap: gnat <--> tang
+Semordnilap: lap <--> pal
+Semordnilap: par <--> rap
+Semordnilap: got <--> tog
+Semordnilap: dim <--> mid
+Semordnilap: bin <--> nib
+Semordnilap: part <--> trap
+Semordnilap: pat <--> tap
+Semordnilap: bird <--> drib
+Semordnilap: leer <--> reel
+Semordnilap: pay <--> yap
+Semordnilap: per <--> rep
+Semordnilap: leper <--> repel
+Semordnilap: lever <--> revel
+Semordnilap: liar <--> rail
+Semordnilap: gulp <--> plug
+Semordnilap: gum <--> mug
+Semordnilap: dog <--> god
+Semordnilap: gut <--> tug
+Semordnilap: lit <--> til
+Semordnilap: ah <--> ha
+Semordnilap: don <--> nod
+Semordnilap: pit <--> tip
+Semordnilap: doom <--> mood
+Semordnilap: door <--> rood
+Semordnilap: bog <--> gob
+Semordnilap: loop <--> pool
+Semordnilap: loot <--> tool
+Semordnilap: bon <--> nob
+Semordnilap: lop <--> pol
+Semordnilap: draw <--> ward
+Semordnilap: haw <--> wah
+Semordnilap: hay <--> yah
+Semordnilap: pot <--> top
+Semordnilap: pow <--> wop
+Semordnilap: dual <--> laud
+Semordnilap: brag <--> garb
+Semordnilap: mar <--> ram
+Semordnilap: mart <--> tram
+Semordnilap: avid <--> diva
+Semordnilap: mat <--> tam
+Semordnilap: bat <--> tab
+Semordnilap: am <--> ma
+Semordnilap: may <--> yam
+Semordnilap: ho <--> oh
+Semordnilap: edit <--> tide
+Semordnilap: eel <--> lee
+Semordnilap: pus <--> sup
+Semordnilap: eh <--> he
+Semordnilap: meet <--> teem
+Semordnilap: hoop <--> pooh
+Semordnilap: bad <--> dab
+Semordnilap: bag <--> gab
+Semordnilap: rat <--> tar
+Semordnilap: raw <--> war
+Semordnilap: em <--> me
+Semordnilap: ban <--> nab
+Semordnilap: emit <--> time
+Semordnilap: en <--> ne
+Semordnilap: bard <--> drab
+Semordnilap: MN <--> NM
+Semordnilap: enol <--> lone
+Semordnilap: cit <--> tic
+Semordnilap: as <--> sa
+Semordnilap: moor <--> room
+Semordnilap: ate <--> eta
+Semordnilap: are <--> era
+Semordnilap: nap <--> pan
+Semordnilap: deep <--> peed
+Semordnilap: deer <--> reed
+Semordnilap: even <--> neve
+Semordnilap: evil <--> live
+Semordnilap: dam <--> mad
+Semordnilap: net <--> ten
+Semordnilap: flow <--> wolf
+Semordnilap: flog <--> golf
+Semordnilap: IR <--> RI
+Semordnilap: iv <--> vi
+Semordnilap: ix <--> xi
+Semordnilap: jar <--> raj
+Semordnilap: it <--> ti
+Semordnilap: gal <--> lag
